@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../VariableLibrary/VariableLibrary/VariableLibrary.csproj" />
+  <Project Path="VariablePart/VariablePart.csproj" />
+</Solution>

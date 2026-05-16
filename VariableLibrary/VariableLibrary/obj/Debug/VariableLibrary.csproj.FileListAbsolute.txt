@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\demo_full\VariableLibrary\VariableLibrary\bin\Debug\VariableLibrary.dll
+C:\Users\user\Desktop\demo_full\VariableLibrary\VariableLibrary\bin\Debug\VariableLibrary.pdb
+C:\Users\user\Desktop\demo_full\VariableLibrary\VariableLibrary\obj\Debug\VariableLibrary.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\demo_full\VariableLibrary\VariableLibrary\obj\Debug\VariableLibrary.g.resources
+C:\Users\user\Desktop\demo_full\VariableLibrary\VariableLibrary\obj\Debug\VariableLibrary.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\demo_full\VariableLibrary\VariableLibrary\obj\Debug\VariableLibrary.dll
+C:\Users\user\Desktop\demo_full\VariableLibrary\VariableLibrary\obj\Debug\VariableLibrary.pdb

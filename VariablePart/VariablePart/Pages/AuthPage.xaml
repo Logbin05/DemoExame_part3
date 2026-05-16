@@ -1,0 +1,32 @@
+﻿<Page x:Class="VariablePart.Pages.AuthPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:VariablePart.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="AuthPage">
+
+    <Grid>
+        <StackPanel
+            HorizontalAlignment="Center"
+            VerticalAlignment="Center">
+            <Border BorderThickness="1"
+                    BorderBrush="#000"
+                    CornerRadius="5"
+                    Margin="0 0 0 25">
+                <TextBlock x:Name="AuthCode" FontSize="14"
+                           TextAlignment="Center" Padding="5"/>
+            </Border>
+
+            <TextBlock Text="Введите код проверки" FontSize="12"
+                       Margin="0 0 0 5"/>
+            <TextBox x:Name="TBInputCode" Padding="5"
+                     FontSize="14" Width="250" Margin="0 0 0 5"/>
+            <Button x:Name="BthAuth" Padding="5"
+                    Content="Подвердить"
+                    Click="BthAuth_Click"/>
+        </StackPanel>
+    </Grid>
+</Page>
